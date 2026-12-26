@@ -1,0 +1,89 @@
+{
+  "name": {
+    "message": "TableFlow – 웹 표 복사 및 내보내기"
+  },
+  "summary": {
+    "message": "웹 표에서 행과 열을 선택해 복사하거나 Excel, CSV, Markdown, JSON으로 저장하세요. 모든 기능을 무료로 브라우저에서 이용할 수 있습니다."
+  },
+  "refresh": {
+    "message": "다시 찾기"
+  },
+  "loading": {
+    "message": "표를 찾고 있습니다…"
+  },
+  "empty": {
+    "message": "화면에 표시된 표를 찾지 못했습니다"
+  },
+  "hint": {
+    "message": "HTML 표가 있는 페이지에서 데이터가 로드되면 다시 찾아보세요."
+  },
+  "restricted": {
+    "message": "이 페이지에 접근할 수 없습니다"
+  },
+  "normal": {
+    "message": "일반 웹페이지에서 TableFlow를 열어 주세요."
+  },
+  "table": {
+    "message": "표"
+  },
+  "rows": {
+    "message": "행"
+  },
+  "cols": {
+    "message": "열"
+  },
+  "selected": {
+    "message": "선택한 범위"
+  },
+  "reset": {
+    "message": "전체 선택"
+  },
+  "copy": {
+    "message": "엑셀용 복사"
+  },
+  "copied": {
+    "message": "클립보드에 복사했습니다"
+  },
+  "save": {
+    "message": "다운로드"
+  },
+  "saved": {
+    "message": "다운로드를 시작했습니다"
+  },
+  "all": {
+    "message": "모든 표를 개별 시트로 저장"
+  },
+  "format": {
+    "message": "파일 형식"
+  },
+  "local": {
+    "message": "기기 내에서 처리"
+  },
+  "coffee": {
+    "message": "커피 한 잔 후원하기"
+  },
+  "prev": {
+    "message": "이전 행"
+  },
+  "next": {
+    "message": "다음 행"
+  },
+  "fail": {
+    "message": "작업을 완료하지 못했습니다. 다시 열어 시도하세요."
+  },
+  "limit": {
+    "message": "선택한 범위가 Excel의 시트 또는 셀 한도를 초과합니다."
+  },
+  "selectRows": {
+    "message": "전체 행 선택 또는 해제"
+  },
+  "selectCols": {
+    "message": "전체 열 선택 또는 해제"
+  },
+  "tooBig": {
+    "message": "페이지의 표 데이터가 너무 커서 미리 볼 수 없습니다."
+  },
+  "language": {
+    "message": "언어"
+  }
+}

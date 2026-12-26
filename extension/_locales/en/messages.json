@@ -1,0 +1,89 @@
+{
+  "name": {
+    "message": "TableFlow – Copy & Export Tables"
+  },
+  "summary": {
+    "message": "Select rows and columns from web tables. Copy to a spreadsheet or save as Excel, CSV, Markdown or JSON. Free and local."
+  },
+  "refresh": {
+    "message": "Scan again"
+  },
+  "loading": {
+    "message": "Looking for tables…"
+  },
+  "empty": {
+    "message": "No visible tables found"
+  },
+  "hint": {
+    "message": "Open a page with an HTML table, wait for the data to load, then scan again."
+  },
+  "restricted": {
+    "message": "This page is unavailable"
+  },
+  "normal": {
+    "message": "Open a regular webpage in a browser tab, then click TableFlow."
+  },
+  "table": {
+    "message": "Table"
+  },
+  "rows": {
+    "message": "Rows"
+  },
+  "cols": {
+    "message": "Columns"
+  },
+  "selected": {
+    "message": "Selected"
+  },
+  "reset": {
+    "message": "Select all"
+  },
+  "copy": {
+    "message": "Copy for Excel"
+  },
+  "copied": {
+    "message": "Copied to clipboard"
+  },
+  "save": {
+    "message": "Download"
+  },
+  "saved": {
+    "message": "Download started"
+  },
+  "all": {
+    "message": "All tables · one sheet each"
+  },
+  "format": {
+    "message": "File format"
+  },
+  "local": {
+    "message": "Processed on this device"
+  },
+  "coffee": {
+    "message": "Buy me a coffee"
+  },
+  "prev": {
+    "message": "Previous rows"
+  },
+  "next": {
+    "message": "Next rows"
+  },
+  "fail": {
+    "message": "Could not finish. Reopen TableFlow and try again."
+  },
+  "limit": {
+    "message": "This selection exceeds Excel’s sheet or cell limits."
+  },
+  "selectRows": {
+    "message": "Toggle all rows"
+  },
+  "selectCols": {
+    "message": "Toggle all columns"
+  },
+  "tooBig": {
+    "message": "This page has too much table data to preview."
+  },
+  "language": {
+    "message": "Language"
+  }
+}

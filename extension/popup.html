@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TableFlow</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <img src="icons/48.png" width="38" height="38" alt="">
+  <div><h1>TableFlow</h1><small>Minimal Orbit</small></div>
+  <select id="language" data-label="language"><option value="en">English</option><option value="ko">한국어</option></select>
+  <button id="refresh" data-label="refresh"><svg viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1 6M20 4v6h-6"/></svg></button>
+</header>
+<main>
+  <section id="notice"><strong id="message"></strong><p id="hint"></p></section>
+  <section id="app" hidden>
+    <select id="table" data-label="table"></select>
+    <div class="bar">
+      <label><input id="rows" type="checkbox" data-label="selectRows"><span data-text="rows"></span></label>
+      <label><input id="cols" type="checkbox" data-label="selectCols"><span data-text="cols"></span></label>
+      <strong id="count"></strong>
+      <button id="reset" data-text="reset"></button>
+    </div>
+    <div id="frame"><table id="grid"></table></div>
+    <div id="wide" hidden><button id="backCols">‹</button><span id="colRange"></span><button id="moreCols">›</button></div>
+    <div class="bar">
+      <span id="status" role="status"></span>
+      <button id="prev" data-label="prev">‹</button>
+      <span id="range"></span>
+      <button id="next" data-label="next">›</button>
+    </div>
+    <div id="actions">
+      <button id="copy"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg><span data-text="copy"></span></button>
+      <select id="format" data-label="format">
+        <option value="xlsx">Excel (.xlsx)</option><option value="csv">CSV</option>
+        <option value="md">Markdown</option><option value="json">JSON</option>
+      </select>
+      <button id="save"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span data-text="save"></span></button>
+    </div>
+    <label id="batch" hidden><input type="checkbox" id="all"><span data-text="all"></span></label>
+  </section>
+</main>
+<footer><span data-text="local"></span><a href="https://buymeacoffee.com/minimalorbit" rel="noopener noreferrer" target="_blank" data-text="coffee"></a></footer>
+<script src="scan.js"></script>
+<script src="export.js"></script>
+<script src="popup.js"></script>
+</body></html>
